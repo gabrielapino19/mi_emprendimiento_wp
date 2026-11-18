@@ -1,7 +1,7 @@
 # Decisiones de mi sitio
 
 **Emprendimiento:** Elysa  
-**Fecha:** 4 de noviembre de 2026 · **Última corrección:** 4 de noviembre de 2026  
+**Fecha:** 4 de noviembre de 2026 · **Última corrección:** 18 de noviembre de 2026 (Checkpoint)  
 
 ---
 
@@ -126,13 +126,44 @@ Qué hago si algo no funciona. **Al menos 3 riesgos**, cada uno con su mitigaci�
 
 ---
 
-## Cambios respecto de la Sumativa 2 (solo en el checkpoint del 18 nov)
+## Cambios respecto de la Sumativa 2 (Checkpoint - 18 nov)
 
-*(Esta sección se completará durante la Entrega 3 el miércoles 18 de noviembre de 2026, documentando los ajustes reales surgidos durante la implementación).*
+Desde la entrega anterior se realizaron mejoras en el sitio web de Elysa, tanto en su diseño como en su contenido y funcionalidad:
+
+- Se mejoró la apariencia visual del sitio mediante código HTML y CSS, utilizando una estética minimalista, colores suaves y una presentación más ordenada.
+- Se completó la página Inicio, incorporando información sobre el emprendimiento y sus servicios.
+- Se desarrolló la página Nosotros para presentar la identidad y propósito de Elysa.
+- Se completó la página Contacto, incorporando un formulario mediante un plugin alternativo (activando la mitigación preventiva contemplada en el Plan B).
+- Se comprobó el funcionamiento del formulario y la recepción de los mensajes en el correo electrónico.
+- Se publicaron tres entradas en la sección Blog con contenido orientado al bienestar.
+- Se mantuvo el tema Prespa Wellness como base del diseño del sitio.
+
+### Tabla de cambios respecto de la entrega anterior
 
 | Qué cambié | Qué había antes | Por qué | Evidencia (captura o commit) |
 |---|---|---|---|
-| *(Pendiente para Checkpoint)* | *(Pendiente para Checkpoint)* | *(Pendiente para Checkpoint)* | *(Pendiente para Checkpoint)* |
+| **Ajustes visuales con HTML y CSS** | Estilos por defecto del tema Prespa Wellness | Lograr una estética minimalista, tonos suaves y orden visual acorde a la identidad holística de Elysa | Código CSS adicional aplicado en el Personalizador y reflejado en el sitio en vivo |
+| **Página Inicio completa** | Estructura inicial básica | Incorporar la información completa del emprendimiento, propuesta de valor y accesos a servicios | Página Inicio publicada y navegable en el menú principal |
+| **Página Nosotros desarrollada** | Página en borrador con texto genérico | Presentar la identidad, misión, valores y propósito de Elysa para generar cercanía y confianza | Página Nosotros publicada con contenido y enlace en el menú |
+| **Formulario de contacto funcional** | Planificación inicial de Contact Form 7 | Se implementó mediante un plugin alternativo para asegurar la entrega de mensajes sin bloqueos | Formulario activo en la página Contacto y prueba de recepción de correos exitosa |
+| **Publicación en el Blog** | Entradas de prueba | Presentar tres artículos educativos completos sobre terapias y bienestar | 3 entradas publicadas y visibles en la sección Blog |
+| **Tema Prespa Wellness** | Tema Prespa Wellness planificado | Se ratifica su uso al demostrar estabilidad, compatibilidad y coherencia visual | Tema activo en producción en InfinityFree (`https://elysa.free.nf/`) |
 
-**Decisión:** Continúo con la propuesta planificada del tema Prespa Wellness y los 5 plugins seleccionados. En el Checkpoint del 18 de noviembre se evaluará si se requiere pivotear o si se ratifica la implementación en curso.
+### Evidencias de los cambios
+
+Las evidencias de esta etapa corresponden a las páginas publicadas y sus funcionalidades operativas:
+
+- **Página Inicio:** Con información del emprendimiento, propuesta de valor y navegación fluida.
+- **Página Nosotros:** Con la presentación de la identidad y propósito de Elysa.
+- **Página Contacto y formulario funcional:** Con formulario operativo y comprobación de recepción de mensajes en el correo electrónico.
+- **Sección Blog con tres entradas publicadas:** Con contenidos sobre autocuidado, terapias energéticas y flores de Bach.
+- **Sitio web en producción:** Activo y navegable en https://elysa.free.nf/.
+
+### Decisión sobre el emprendimiento
+
+**Decisión: Continuar.**
+
+Se decide continuar con el desarrollo de Elysa, ya que el sitio permite presentar el emprendimiento, informar sobre sus servicios y facilitar el contacto con potenciales clientes.
+
+Las mejoras realizadas permiten contar con una página más completa, organizada y coherente con la identidad del proyecto.
 

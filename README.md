@@ -100,7 +100,7 @@ Se utiliza el plugin **BackWPup** para generar copias completas de la base de da
 
 ## Cómo me organicé
 
-La planificación detallada del proyecto, el cronograma de trabajo con carta Gantt y el análisis de riesgos (Plan B) se encuentran documentados en [`proyecto/decisiones.md`](proyecto/decisiones.md).
+La planificación detallada del proyecto, el cronograma de trabajo con carta Gantt, el análisis de riesgos (Plan B) y el registro del Checkpoint del 18 de noviembre se encuentran documentados en [`proyecto/decisiones.md`](proyecto/decisiones.md), donde se ratifica la decisión de continuar con el desarrollo de Elysa.
 
 ---
 
