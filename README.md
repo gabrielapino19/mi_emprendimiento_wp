@@ -5,6 +5,7 @@
 - **Sitio en producción:** https://elysa.free.nf/?i=1
 - **Prototipo en Stitch:** https://stitch.withgoogle.com/projects/13663528510219468781
 - **Repo del Parcial 02:** https://github.com/gabrielapino19/mi-emprendimiento.git
+- **Repo de este proyecto (WordPress):** https://github.com/gabrielapino19/mi_emprendimiento_wp.git
 - **Autor/a:** Gabriela Pino, sección 001D
 
 ## Contexto de la web
@@ -44,7 +45,7 @@ Procedimiento planificado para migración y sincronización de datos entre el en
 2. **En producción:** En la instalación limpia de WordPress en InfinityFree, instalar y activar el tema **Prespa Wellness** y los plugins correspondientes.
 3. **Importar:** Cargar el paquete exportado utilizando el importador de WordPress o plugin de migración para restaurar la estructura y los medios.
 4. **Revisar:** Comprobar la estructura de enlaces permanentes (`/%postname%/`), asignación del menú principal, asignación de la página de inicio estática, visualización de imágenes y funcionamiento del formulario de contacto.
-5. **Registro de incidencias:** *(Se documentarán en el Checkpoint del 18 de noviembre conforme avance la fase de implementación).*
+5. **Registro de incidencias:** Documentado en [`proyecto/decisiones.md`](proyecto/decisiones.md) (sección *Cambios respecto de la Sumativa 2*): se aplicó CSS adicional en el Personalizador y se activó la mitigación del Plan B usando un plugin alternativo de formulario de contacto para asegurar la recepción de correos en InfinityFree.
 
 ---
 
@@ -75,7 +76,7 @@ Se utiliza el plugin **BackWPup** para generar copias completas de la base de da
 | Plugin | Para qué lo uso | Gratis o de pago | Versión probada |
 |---|---|---|---|
 | **Yoast SEO** | Optimización de títulos, meta descripciones, legibilidad y mapas XML para posicionamiento en Google | Gratis (Freemium) | Probado hasta WP 6.7 |
-| **Contact Form 7** | Formulario de contacto directo para consultas de terapias holísticas y pedidos florales | Gratis (Open Source) | Probado hasta WP 6.7 |
+| **Contact Form 7** *(o plugin alternativo según Plan B)* | Formulario de contacto directo para consultas de terapias holísticas y pedidos florales *(ver registro de cambio en [`proyecto/decisiones.md`](proyecto/decisiones.md))* | Gratis (Open Source) | Probado hasta WP 6.7 |
 | **BackWPup** | Generación de respaldos completos de la base de datos MySQL y archivos del sitio | Gratis (Freemium) | Probado hasta WP 6.7 |
 | **Akismet Anti-spam** | Filtro automático de spam en los comentarios del blog y envíos de formularios | Gratis (sitios personales) | Probado hasta WP 6.7 |
 | **AddToAny Share Buttons** | Botones para compartir artículos de salud y bienestar en redes sociales y WhatsApp | Gratis (100% gratuito) | Probado hasta WP 6.7 |
@@ -106,12 +107,11 @@ La planificación detallada del proyecto, el cronograma de trabajo con carta Gan
 
 ## Plan de continuidad y rendimiento
 
-*(Apartados correspondientes a la Entrega 4)*
-- **Plan de continuidad (etapa 2 de mi web):** [`plan-de-continuidad.md`](proyecto/plan-de-continuidad.md) *(Pendiente para Entrega 4)*
-- **Análisis de rendimiento con Lighthouse:** [`lighthouse.md`](proyecto/lighthouse.md) *(Pendiente para Entrega 4)*
+- **Plan de continuidad (etapa 2 de mi web):** [`proyecto/plan-de-continuidad.md`](proyecto/plan-de-continuidad.md) — Define las funcionalidades que quedaron fuera de la etapa 1 (tienda WooCommerce, pasarela de pago, reservas, cuestionario y testimonios), recursos, hosting requerido, cronograma y mitigación de riesgos.
+- **Análisis de rendimiento con Lighthouse:** [`proyecto/lighthouse.md`](proyecto/lighthouse.md) — Evaluación móvil de Rendimiento, Accesibilidad, Buenas prácticas y SEO sobre `https://elysa.free.nf/` y mejoras propuestas.
 
 ---
 
 ## Uso de IA
 
-- **Asistente de IA (Gemini / Antigravity):** Utilizado para investigar y validar técnicamente los requisitos oficiales de los plugins en WordPress.org, estructurar el cronograma del proyecto en formato Mermaid y dar formato profesional a la documentación en Markdown siguiendo las pautas de la asignatura. Se hizo revision de todas las decisiones sobre el proyecto.
+- **Asistente de IA (Gemini / Antigravity):** Utilizado para investigar y validar técnicamente los requisitos oficiales de los plugins en WordPress.org, estructurar los cronogramas del proyecto en formato Mermaid, redactar el plan de continuidad de la etapa 2 (`proyecto/plan-de-continuidad.md`), preparar la estructura de análisis de Lighthouse (`proyecto/lighthouse.md`) y actualizar la documentación final en Markdown siguiendo las pautas de la asignatura. Se realizó revisión de todas las decisiones sobre el proyecto.
