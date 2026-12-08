@@ -19,10 +19,4 @@ Solicité ayuda para organizar las tareas pendientes, mejorar el sitio web, opti
 
 La IA propuso un plan de trabajo dividido en etapas, con instrucciones para documentar los avances, optimizar los recursos y generar evidencias.
 
-## Correcciones realizadas
 
-[Completar con las correcciones que realmente se hayan solicitado y aplicado.]
-
-## Resultado
-
-[Completar cuando se hayan realizado las modificaciones.]
