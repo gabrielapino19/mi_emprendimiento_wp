@@ -1,117 +1,302 @@
-# Elysa · Sitio WordPress
+# Elysa · Sitio web WordPress
 
-> Sitio web desarrollado para el emprendimiento **Elysa**, enfocado en bienestar integral y terapias holísticas. Proyecto correspondiente a la **Evaluación 03 — Sitios Web y Landing Pages (MKA1203, DUOC)**. Las instrucciones oficiales del proyecto se encuentran en [`indicaciones/README.md`](indicaciones/README.md).
+Sitio web desarrollado para el emprendimiento **Elysa**, enfocado en bienestar integral y terapias holísticas. Proyecto correspondiente a la Evaluación 03 de Sitios Web y Landing Pages (MKA1203, DUOC).
 
-- **Sitio en producción:** https://elysa.free.nf/?i=1
+- **Sitio en producción:** https://elysa.free.nf/
 - **Prototipo en Stitch:** https://stitch.withgoogle.com/projects/13663528510219468781
-- **Repo del Parcial 02:** https://github.com/gabrielapino19/mi-emprendimiento.git
-- **Repo de este proyecto (WordPress):** https://github.com/gabrielapino19/mi_emprendimiento_wp.git
-- **Autor/a:** Gabriela Pino, sección 001D
-
-## Contexto de la web
-
-Elysa es un emprendimiento dedicado al bienestar integral, que ofrece terapias holísticas y productos personalizados para el equilibrio emocional y energético. Está dirigido a personas interesadas en el autocuidado, el autoconocimiento y las alternativas complementarias para su bienestar. El sitio web busca facilitar el acceso a información sobre nuestros servicios y productos, resolviendo las dificultades para conocerlos y encontrar una forma de contacto. Queremos que las personas conozcan Elysa, exploren nuestras opciones y se animen a consultar o solicitar nuestros servicios.
-
-## Mi tema
-
-- [x] **Tema descargado:** Prespa Wellness · [Ficha oficial en WordPress.org](https://wordpress.org/themes/prespa-wellness/)
+- **Repositorio del proyecto:** https://github.com/gabrielapino19/mi_emprendimiento_wp
+- **Repositorio del Parcial 02:** https://github.com/gabrielapino19/mi-emprendimiento
+- **Tema utilizado:** Prespa Wellness
+- **Autora:** Gabriela Pino
 
 ---
 
-## Instrucciones de tema descargado
+## 1. Contexto del proyecto
 
-### Requisitos del tema
+Elysa es un emprendimiento dedicado al bienestar integral, que ofrece terapias holísticas y productos personalizados para el equilibrio emocional y energético.
 
-| Dato | Mi tema |
+Está dirigido a personas interesadas en el autocuidado, el autoconocimiento y las alternativas complementarias para su bienestar.
+
+El sitio web busca facilitar el acceso a información sobre los servicios y productos de Elysa, permitiendo que las personas conozcan la propuesta del emprendimiento, exploren sus opciones y puedan realizar consultas mediante los canales de contacto.
+
+### Objetivos del sitio
+
+- Presentar la identidad y propuesta de Elysa.
+- Informar sobre las terapias y servicios disponibles.
+- Entregar contenido relacionado con el bienestar integral.
+- Facilitar la comunicación con personas interesadas.
+- Transmitir confianza mediante una presentación visual clara y coherente.
+
+---
+
+## 2. Requisitos del proyecto
+
+Para ejecutar el sitio se necesita:
+
+| Elemento | Requisito o configuración |
 |---|---|
-| **Nombre y enlace a la ficha** | Prespa Wellness ([Ficha en WordPress.org](https://wordpress.org/themes/prespa-wellness/)) |
-| **Gratis o de pago** | Gratuito (licencia GPLv2 o superior) |
-| **Tipo (clásico o de bloques)** | Tema clásico con soporte de bloques Gutenberg (child theme de Prespa) |
-| **Versión de WordPress que requiere** | 6.1 o superior |
-| **Versión de PHP que requiere** | 5.6 o superior (recomendado 7.4 o superior) |
-| **Plugins que necesita (si alguno)** | Ninguno obligatorio; compatible con Contact Form 7 y Easy Appointments |
-| **Licencia** | GNU General Public License v2 o posterior |
+| CMS | WordPress |
+| Tema | Prespa Wellness |
+| Tipo de tema | Tema clásico compatible con Gutenberg |
+| Hosting | Servidor compatible con WordPress |
+| PHP | Versión compatible con la versión de WordPress y el tema instalados |
+| Base de datos | MySQL o MariaDB compatible con WordPress |
+| Protocolo | HTTPS recomendado |
+| Acceso a archivos | FTP o administrador de archivos del hosting |
+| Acceso a base de datos | phpMyAdmin o herramienta equivalente |
 
-### Cómo llevar mi sitio de Local a producción
+Se recomienda utilizar versiones de PHP y de base de datos que estén soportadas por la versión de WordPress instalada y por el proveedor de hosting.
 
-Procedimiento planificado para migración y sincronización de datos entre el entorno local (Local WP) y producción (InfinityFree):
+### Tema
 
-- **Plugin de migración planificado:** All-in-One WP Migration o exportador nativo de WordPress / BackWPup. Gratis (con límite de tamaño estándar de subida en hosting).
-- **Qué se exporta:** Entradas del blog, páginas estáticas, imágenes de la biblioteca de medios, menús de navegación y opciones de personalización.
+El tema utilizado es **Prespa Wellness**, descargado desde WordPress.org.
 
-**Pasos:**
+Ficha oficial: https://wordpress.org/themes/prespa-wellness/
 
-1. **En Local:** Generar el archivo de exportación completo (`.wpress` o archivo `.xml` de contenido más respaldo de `wp-content`) desde el plugin de migración o herramientas de exportación.
-2. **En producción:** En la instalación limpia de WordPress en InfinityFree, instalar y activar el tema **Prespa Wellness** y los plugins correspondientes.
-3. **Importar:** Cargar el paquete exportado utilizando el importador de WordPress o plugin de migración para restaurar la estructura y los medios.
-4. **Revisar:** Comprobar la estructura de enlaces permanentes (`/%postname%/`), asignación del menú principal, asignación de la página de inicio estática, visualización de imágenes y funcionamiento del formulario de contacto.
-5. **Registro de incidencias:** Documentado en [`proyecto/decisiones.md`](proyecto/decisiones.md) (sección *Cambios respecto de la Sumativa 2*): se aplicó CSS adicional en el Personalizador y se activó la mitigación del Plan B usando un plugin alternativo de formulario de contacto para asegurar la recepción de correos en InfinityFree.
+El tema se utiliza como base visual del sitio y fue adaptado al contenido y a la identidad del emprendimiento.
 
 ---
 
-## Respaldo y reinstalación en otro servidor
+## 3. Estructura y contenido
 
-El objetivo de este proyecto es que el sitio pueda respaldarse y reinstalarse de forma confiable en cualquier servidor.
+El sitio contempla las siguientes secciones:
 
-**Qué respaldar:**
+- **Inicio:** presentación del emprendimiento y bienvenida.
+- **Nosotros:** información sobre Elysa, su propósito y valores.
+- **Servicios:** presentación de las terapias y alternativas de bienestar.
+- **Blog:** publicaciones informativas relacionadas con el bienestar y el autocuidado.
+- **Contacto:** formulario y canales de comunicación.
 
-- Los archivos de WordPress (tema Prespa Wellness, plugins instalados y carpeta `wp-content/uploads` con imágenes y medios).
-- La base de datos MySQL (tablas con páginas, entradas, categorías, menús y configuraciones generales).
+También se publicaron páginas informativas de privacidad y cookies.
 
-**Cómo respaldo mi sitio:**  
-Se utiliza el plugin **BackWPup** para generar copias completas de la base de datos y de la carpeta `wp-content`. Las copias se descargan en formato comprimido `.zip` a almacenamiento local seguro o se sincronizan con servicios en la nube (Dropbox), realizándose de forma periódica y obligatoriamente antes de cualquier actualización crítica de tema o plugins.
+### Imágenes optimizadas
 
-**Cómo lo reinstalo en un servidor nuevo:**
+Se optimizaron cuatro imágenes principales y se convirtieron al formato WebP para reducir su peso y favorecer la carga del sitio.
 
-1. **Requisitos del servidor:** PHP 7.4 o superior, MySQL 5.7 o MariaDB 10.4+, WordPress 6.1+ y al menos 500 MB de espacio disponible.
-2. **Instalar WordPress limpio:** Instalar la versión base de WordPress en el nuevo servidor (mediante instalador de hosting o subida manual).
-3. **Restaurar el respaldo:** Subir y extraer los archivos de `wp-content` e importar la base de datos MySQL (vía phpMyAdmin o a través del plugin de respaldo).
-4. **Ajustar:** Actualizar las URLs del sitio si el dominio cambia, guardar la estructura de enlaces permanentes en **Ajustes > Enlaces permanentes**, y verificar la asignación del menú y de la página de inicio en **Ajustes > Lectura**.
-5. **Probar:** Realizar una auditoría visual de todas las páginas (Inicio, Nosotros, Servicios, Blog, Contacto), verificar la carga de imágenes y enviar un mensaje de prueba a través de Contact Form 7 para validar la recepción de correos.
+- Portada: `elysa-portada.webp`
+- Tameana: `tameana.webp`
+- Péndulo hebreo: `pendulo-hebreo.webp`
+- Reiki Usui: `reiki-usui.webp`
 
----
-
-## Plugins seleccionados / planificados
-
-| Plugin | Para qué lo uso | Gratis o de pago | Versión probada |
-|---|---|---|---|
-| **Yoast SEO** | Optimización de títulos, meta descripciones, legibilidad y mapas XML para posicionamiento en Google | Gratis (Freemium) | Probado hasta WP 6.7 |
-| **Contact Form 7** *(o plugin alternativo según Plan B)* | Formulario de contacto directo para consultas de terapias holísticas y pedidos florales *(ver registro de cambio en [`proyecto/decisiones.md`](proyecto/decisiones.md))* | Gratis (Open Source) | Probado hasta WP 6.7 |
-| **BackWPup** | Generación de respaldos completos de la base de datos MySQL y archivos del sitio | Gratis (Freemium) | Probado hasta WP 6.7 |
-| **Akismet Anti-spam** | Filtro automático de spam en los comentarios del blog y envíos de formularios | Gratis (sitios personales) | Probado hasta WP 6.7 |
-| **AddToAny Share Buttons** | Botones para compartir artículos de salud y bienestar en redes sociales y WhatsApp | Gratis (100% gratuito) | Probado hasta WP 6.7 |
+Las imágenes están alojadas en la biblioteca de medios de WordPress y utilizan direcciones HTTPS.
 
 ---
 
-## Páginas y entradas
+## 4. Formulario de contacto
 
-- **Páginas (Fase 1):**
-  1. Inicio (portada y bienvenida)
-  2. Contacto (formulario y canales de consulta)
-  3. Nosotros (historia, visión holística y valores)
-  4. Servicios (detalle de Reiki, Tameana, Tarot terapéutico, Péndulo Hebreo y Flores de Bach)
-  5. Blog (artículos educativos sobre bienestar y autocuidado)
+El sitio incluye un formulario de contacto con los siguientes campos:
 
-- **Entradas del blog:**
-  1. Introducción al bienestar holístico y la armonía energética
-  2. Beneficios de las Flores de Bach para el equilibrio emocional
-  3. Cómo prepararte para tu primera sesión de Reiki
+- Nombre.
+- Correo electrónico.
+- Asunto.
+- Mensaje.
 
----
+También se dispone de WhatsApp como alternativa de comunicación.
 
-## Cómo me organicé
-
-La planificación detallada del proyecto, el cronograma de trabajo con carta Gantt, el análisis de riesgos (Plan B) y el registro del Checkpoint del 18 de noviembre se encuentran documentados en [`proyecto/decisiones.md`](proyecto/decisiones.md), donde se ratifica la decisión de continuar con el desarrollo de Elysa.
+Se realizó una prueba de envío para comprobar el funcionamiento del formulario, la confirmación de envío y la recepción del mensaje en el correo configurado.
 
 ---
 
-## Plan de continuidad y rendimiento
+## 5. Respaldo del sitio
 
-- **Plan de continuidad (etapa 2 de mi web):** [`proyecto/plan-de-continuidad.md`](proyecto/plan-de-continuidad.md) — Define las funcionalidades que quedaron fuera de la etapa 1 (tienda WooCommerce, pasarela de pago, reservas, cuestionario y testimonios), recursos, hosting requerido, cronograma y mitigación de riesgos.
-- **Análisis de rendimiento con Lighthouse:** [`proyecto/lighthouse.md`](proyecto/lighthouse.md) — Evaluación móvil de Rendimiento, Accesibilidad, Buenas prácticas y SEO sobre `https://elysa.free.nf/` y mejoras propuestas.
+El respaldo permite conservar los archivos y la información de WordPress para recuperar el sitio ante errores, cambios de hosting o problemas técnicos.
+
+### Intento de respaldo automático
+
+Se intentó utilizar el plugin BackWPup para generar una copia de seguridad. Sin embargo, el proceso no pudo iniciarse y mostró el siguiente mensaje:
+
+`The backup process could not be started! Please try to contact our support.`
+
+También se presentaron dificultades relacionadas con WP-Cron. Por este motivo, no se considera que BackWPup haya generado un respaldo exitoso.
+
+### Procedimiento de respaldo manual utilizado
+
+El 8 de diciembre de 2026 se realizó una copia manual del sitio mediante dos procedimientos:
+
+**A. Respaldo de la base de datos**
+
+1. Ingresar al panel de control del hosting.
+2. Abrir phpMyAdmin.
+3. Seleccionar la base de datos correspondiente a WordPress.
+4. Elegir la opción Exportar.
+5. Utilizar el método de exportación rápida y el formato SQL.
+6. Descargar el archivo `.sql`.
+7. Guardarlo en una ubicación privada y segura.
+
+**B. Respaldo de los archivos**
+
+1. Abrir FileZilla o un cliente FTP equivalente.
+2. Conectarse al servidor utilizando las credenciales FTP.
+3. Ubicar la carpeta `htdocs`, donde se encuentran los archivos del sitio.
+4. Descargar la carpeta completa al computador.
+5. Comprobar que la descarga haya finalizado correctamente.
+
+**C. Almacenamiento**
+
+Ambas copias se guardaron juntas en una carpeta privada denominada `Respaldo Elysa`, fuera del repositorio público de GitHub.
+
+Por seguridad, los archivos SQL, las credenciales y el archivo `wp-config.php` no deben publicarse en el repositorio.
+
+### Recomendaciones para futuros respaldos
+
+- Realizar respaldos antes de actualizar WordPress, temas o plugins.
+- Mantener una copia de la base de datos y otra de los archivos.
+- Guardar una segunda copia en una ubicación segura.
+- Comprobar periódicamente que los archivos descargados estén completos.
+- Realizar una prueba de restauración antes de depender de un respaldo para recuperar el sitio.
 
 ---
 
-## Uso de IA
+## 6. Cómo reinstalar el sitio en otro servidor
 
-- **Asistente de IA (Gemini / Antigravity):** Utilizado para investigar y validar técnicamente los requisitos oficiales de los plugins en WordPress.org, estructurar los cronogramas del proyecto en formato Mermaid, redactar el plan de continuidad de la etapa 2 (`proyecto/plan-de-continuidad.md`), preparar la estructura de análisis de Lighthouse (`proyecto/lighthouse.md`) y actualizar la documentación final en Markdown siguiendo las pautas de la asignatura. Se realizó revisión de todas las decisiones sobre el proyecto.
+Para trasladar Elysa a otro hosting se necesitan los archivos descargados y la exportación de la base de datos.
+
+### Paso 1. Preparar el nuevo servidor
+
+1. Contratar o habilitar un hosting compatible con WordPress.
+2. Crear una base de datos MySQL o MariaDB.
+3. Registrar el nombre de la base de datos, usuario, contraseña y servidor.
+4. Habilitar PHP y HTTPS.
+
+### Paso 2. Restaurar los archivos
+
+1. Conectarse al nuevo servidor mediante FTP o el administrador de archivos.
+2. Abrir la carpeta pública del sitio.
+3. Subir los archivos incluidos en el respaldo de `htdocs`.
+4. Comprobar que los archivos de WordPress estén ubicados correctamente.
+
+### Paso 3. Restaurar la base de datos
+
+1. Abrir phpMyAdmin en el nuevo hosting.
+2. Seleccionar la base de datos creada.
+3. Ingresar a la opción Importar.
+4. Seleccionar el archivo `.sql` del respaldo.
+5. Ejecutar la importación.
+6. Comprobar que las tablas se hayan cargado correctamente.
+
+### Paso 4. Configurar WordPress
+
+1. Revisar el archivo `wp-config.php`.
+2. Actualizar los datos de conexión a la nueva base de datos:
+   - Nombre de la base de datos.
+   - Usuario.
+   - Contraseña.
+   - Servidor.
+3. Revisar la dirección del sitio si cambia el dominio.
+4. Actualizar las referencias de URL de forma segura, utilizando una herramienta compatible con WordPress.
+5. Verificar que el certificado HTTPS esté activo.
+
+**Importante:** nunca publicar el archivo `wp-config.php`, porque contiene información sensible de conexión.
+
+### Paso 5. Revisar el sitio restaurado
+
+Una vez realizada la migración:
+
+- Ingresar al panel de administración de WordPress.
+- Revisar que el tema Prespa Wellness esté activo.
+- Comprobar que las páginas y entradas estén disponibles.
+- Revisar las imágenes de la biblioteca de medios.
+- Verificar los menús y enlaces.
+- Comprobar los enlaces permanentes en Ajustes.
+- Probar el formulario de contacto.
+- Revisar la visualización en computador y celular.
+- Confirmar que el sitio funcione mediante HTTPS.
+
+---
+
+## 7. Evaluación de rendimiento con Lighthouse
+
+Se utilizó Lighthouse para evaluar el sitio publicado en móvil y ordenador.
+
+### Resultados finales registrados – 8 de diciembre de 2026
+
+| Categoría | Móvil | Ordenador |
+|---|---:|---:|
+| Rendimiento | 99 | 99 |
+| Accesibilidad | 92 | 93 |
+| Buenas prácticas | 100 | 100 |
+| SEO | 92 | 92 |
+
+### Mejoras realizadas
+
+1. Conversión de cuatro imágenes principales a formato WebP.
+2. Actualización de direcciones HTTP a HTTPS.
+3. Revisión de la carga de imágenes y recursos visuales.
+4. Análisis de accesibilidad y SEO para identificar oportunidades de mejora.
+
+El análisis detallado se encuentra en:
+
+`proyecto/lighthouse.md`
+
+---
+
+## 8. Plan de continuidad
+
+La segunda etapa del proyecto considera futuras mejoras para ampliar las funcionalidades de Elysa.
+
+Entre las funcionalidades planificadas se encuentran:
+
+- Evaluar la incorporación de una tienda mediante WooCommerce.
+- Incorporar un sistema de reservas para terapias.
+- Evaluar una pasarela de pago.
+- Mejorar la presentación de testimonios.
+- Continuar optimizando accesibilidad y SEO.
+- Evaluar mejoras de hosting y seguridad.
+
+La planificación incluye recursos necesarios, prioridades, cronograma y riesgos.
+
+Documento:
+
+`proyecto/plan-de-continuidad.md`
+
+---
+
+## 9. Organización del proyecto
+
+Los documentos de planificación, decisiones y evidencias se encuentran organizados dentro de la carpeta `proyecto/`.
+
+Documentos principales:
+
+| Archivo | Contenido |
+|---|---|
+| `proyecto/examen.md` | Documentación general y lista de verificación del examen final |
+| `proyecto/lighthouse.md` | Resultados y análisis de Lighthouse |
+| `proyecto/plan-de-continuidad.md` | Planificación de la segunda etapa y respaldo |
+| `proyecto/reflexion-final.md` | Reflexión sobre el desarrollo del proyecto |
+| `proyecto/prompts/00-contexto.md` | Registro de contexto y apoyo de inteligencia artificial |
+
+---
+
+## 10. Uso de inteligencia artificial
+
+Se utilizaron herramientas de inteligencia artificial como apoyo durante el desarrollo del proyecto.
+
+Se emplearon para:
+
+- Orientar la configuración de WordPress.
+- Resolver problemas técnicos durante la publicación.
+- Organizar y mejorar los contenidos.
+- Apoyar la optimización de imágenes.
+- Interpretar los resultados de Lighthouse.
+- Documentar procedimientos y decisiones.
+- Preparar la documentación final del proyecto.
+
+Las respuestas y propuestas fueron revisadas y adaptadas antes de aplicarlas al sitio.
+
+El registro de contexto se encuentra en:
+
+`proyecto/prompts/00-contexto.md`
+
+---
+
+## 11. Estado final del proyecto
+
+Elysa se encuentra publicado en producción mediante InfinityFree y cuenta con el tema Prespa Wellness, páginas informativas, contenido, formulario de contacto y recursos visuales optimizados.
+
+Se realizó una evaluación con Lighthouse y se documentaron las mejoras aplicadas. Además, se efectuó un respaldo manual de los archivos y de la base de datos, debido a que el respaldo automático mediante BackWPup no pudo completarse.
+
+La documentación del proyecto registra el proceso de desarrollo, las decisiones tomadas, las evidencias, el análisis de rendimiento y las propuestas para una segunda etapa.
+
+**Sitio publicado:** https://elysa.free.nf/
+
+**Repositorio:** https://github.com/gabrielapino19/mi_emprendimiento_wp
