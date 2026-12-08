@@ -53,3 +53,43 @@ En conclusión, el sitio presenta un desempeño técnico sólido. Se recomienda 
 | **Optimizar imágenes a WebP y migrar a hosting pago con caché en Etapa 2** | Reduce el **Speed Index en móvil (3,8 s)** y mejora el tiempo de respuesta inicial del servidor más allá de los límites de InfinityFree. | Propuesta | Planificada como Prioridad 1 en [`plan-de-continuidad.md`](plan-de-continuidad.md). |
 
 > No se evalúa que saques un puntaje alto, sino que entiendas qué mide Lighthouse y qué harías para mejorar. Reconoce los límites del hosting gratuito si influyen en tu resultado.
+>
+> 
+## Nueva medición después de optimizar imágenes
+
+**Fecha:** 8 de diciembre de 2026  
+**Sitio evaluado:** https://elysa.free.nf/  
+**Herramienta:** Google PageSpeed Insights / Lighthouse
+
+### Resultados en móvil
+
+| Categoría | Puntuación |
+|---|---:|
+| Rendimiento | 99 |
+| Accesibilidad | 92 |
+| Buenas prácticas | 77 |
+| SEO | 92 |
+
+### Resultados en ordenador
+
+| Categoría | Puntuación |
+|---|---:|
+| Rendimiento | 99 |
+| Accesibilidad | 93 |
+| Buenas prácticas | 77 |
+| SEO | 92 |
+
+### Cambios realizados
+
+Se optimizaron las cuatro imágenes principales del sitio y se convirtieron al formato WebP. Posteriormente, se subieron a la Biblioteca de medios de WordPress y se reemplazaron las direcciones externas por las nuevas direcciones alojadas en el propio sitio.
+
+Se verificó que las imágenes cargaran correctamente y que el diseño de la página se mantuviera después de actualizar.
+
+### Análisis
+
+Los resultados muestran un rendimiento de 99 puntos tanto en móvil como en ordenador. La accesibilidad alcanzó 92 puntos en móvil y 93 en ordenador. El SEO obtuvo 92 puntos en ambos dispositivos.
+
+La categoría de buenas prácticas obtuvo 77 puntos, por lo que requiere una revisión de los diagnósticos de Lighthouse para identificar los problemas concretos y determinar las correcciones necesarias.
+
+
+
