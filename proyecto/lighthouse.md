@@ -92,4 +92,21 @@ Los resultados muestran un rendimiento de 99 puntos tanto en móvil como en orde
 La categoría de buenas prácticas obtuvo 77 puntos, por lo que requiere una revisión de los diagnósticos de Lighthouse para identificar los problemas concretos y determinar las correcciones necesarias.
 
 
+### Correcciones realizadas
+
+Se verificó el funcionamiento del sitio mediante HTTPS y se actualizaron las cuatro imágenes principales para utilizar direcciones seguras.
+
+Después de estos cambios se realizó una nueva evaluación con Google PageSpeed Insights. La categoría Buenas prácticas alcanzó 100 puntos tanto en móvil como en ordenador.
+
+Aunque algunos diagnósticos de seguridad todavía muestran advertencias, estos ya no afectan la puntuación de esta categoría. Se deja constancia de los resultados obtenidos y de las mejoras realizadas.
+
+### Evidencias
+
+- Captura de Lighthouse en móvil con 100 puntos en Buenas prácticas.
+- <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2cf0b207-2b24-4e0d-9e23-11eaa2efce09" />
+
+- Captura de Lighthouse en ordenador con 100 puntos en Buenas prácticas.
+- <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f97a8fa7-7c73-4226-b178-18c7aa8fafe4" />
+
+
 
