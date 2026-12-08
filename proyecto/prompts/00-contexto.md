@@ -19,4 +19,23 @@ Solicité ayuda para organizar las tareas pendientes, mejorar el sitio web, opti
 
 La IA propuso un plan de trabajo dividido en etapas, con instrucciones para documentar los avances, optimizar los recursos y generar evidencias.
 
+# Registro de uso de IA – Mejoras de WordPress
 
+## Contexto
+El proyecto Elysa consiste en un sitio web de bienestar integral y terapias holísticas, desarrollado con WordPress y publicado mediante InfinityFree.
+
+## Solicitud realizada
+Se solicitó apoyo para mejorar el sitio web, optimizar sus imágenes, revisar su seguridad y preparar un respaldo del contenido.
+
+## Trabajo realizado
+- Se reemplazaron imágenes externas por imágenes WebP alojadas en WordPress.
+- Se actualizaron las direcciones de las imágenes para utilizar HTTPS.
+- Se revisaron los resultados de Google Lighthouse.
+- Se instalaron y probaron herramientas de respaldo.
+- Debido a problemas con BackWPup y WP-Cron, se realizó un respaldo manual mediante phpMyAdmin y FTP.
+
+## Resultado
+El sitio alcanzó 100 puntos en Buenas prácticas de Lighthouse, tanto en móvil como en ordenador. También se obtuvo una copia manual de la base de datos y de los archivos de WordPress.
+
+## Aprendizaje
+La IA me ayudó a comprender los procedimientos técnicos y a resolver problemas paso a paso. Revisé los cambios y los apliqué en mi propio sitio web.
