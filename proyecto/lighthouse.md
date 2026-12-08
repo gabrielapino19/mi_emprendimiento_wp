@@ -1,106 +1,68 @@
-# Análisis de rendimiento con Lighthouse
+# Informe de Lighthouse – Elysa
 
-**Sitio analizado:** https://elysa.free.nf/  
-**Herramienta:** Google PageSpeed Insights (Lighthouse)  
-**Dispositivo:** móvil  
-**Fecha del análisis:** 25 de noviembre de 2026
+**Proyecto:** Elysa – Bienestar integral y terapias holísticas  
+**Sitio web:** https://elysa.free.nf/  
+**Fecha de evaluación:** 8 de diciembre de 2026  
+**Herramienta:** Google Lighthouse
 
-## 1. Resultados (1 pt)
+## 1. Objetivo
 
-| Categoría | Puntaje en móvil (0 a 100) | Referencia en ordenador |
-|---|---|---|
-| Rendimiento | **98** | 99 |
-| Accesibilidad | **87** | 87 |
-| Buenas prácticas | **100** | 100 |
-| SEO | **91** | 91 |
+Evaluar el sitio web de Elysa mediante Google Lighthouse para revisar su rendimiento, accesibilidad, buenas prácticas y posicionamiento SEO, identificando oportunidades de mejora.
 
-**Métricas clave observadas en móvil (Rendimiento):**
-- **First Contentful Paint (FCP):** 1,3 s
-- **Renderizado del mayor elemento con contenido (LCP):** 1,3 s
-- **Total Blocking Time (TBT):** 0 ms
-- **Cambios de diseño acumulados (CLS):** 0
-- **Speed Index (SI):** 3,8 s *(única métrica en rango medio/ámbar)*
+## 2. Resultados obtenidos
 
-**Evidencia:**
-- Informe en móvil: [PageSpeed Insights · Móvil (`https://elysa.free.nf/`)](https://pagespeed.web.dev/analysis/https-elysa-free-nf/qqb7w0lqhe6x5iky5vfx21?form_factor=mobile)
-- Informe complementario en escritorio: [PageSpeed Insights · Ordenador (`https://elysa.free.nf/`)](https://pagespeed.web.dev/analysis/https-elysa-free-nf/qqb7w0lqhe6x5iky5vfx21?form_factor=desktop)
+### Versión móvil
 
-## 2. Análisis (1 pt)
-
-- **Qué significan mis puntajes:**
-  - **Rendimiento (98/100 en móvil):** mide la velocidad de carga, respuesta e interactividad visual en una conexión móvil simulada. Con `FCP` y `LCP` en `1,3 s`, `0 ms` de bloqueo (`TBT`) y `0` en cambios de diseño acumulados (`CLS`), el sitio carga muy rápido y de forma estable; únicamente el *Speed Index* (`3,8 s`) aparece en rango medio por la velocidad de respuesta del servidor gratuito.
-  - **Accesibilidad (87/100):** evalúa qué tan utilizable es la web para todas las personas, incluyendo usuarios con lectores de pantalla o baja visión (contraste de colores, textos alternativos en imágenes, jerarquía de encabezados y etiquetas). Es un buen puntaje base, pero constituye el principal ámbito de mejora.
-  - **Buenas prácticas (100/100):** verifica el cumplimiento de estándares técnicos modernos de seguridad, ausencia de errores en consola y correcta entrega de recursos. El sitio cumple con todas las verificaciones técnicas evaluadas.
-  - **SEO (91/100):** mide qué tan bien estructurada está la página para ser comprendida e indexada por buscadores como Google. Muestra una optimización técnica sólida con margen para pequeños ajustes de metadatos o enlaces.
-- **Mi mejor categoría y por qué:** **Buenas prácticas (100/100)** y **Rendimiento (98/100 en móvil / 99/100 en escritorio)**, lo que refleja una experiencia de navegación rápida, estable (`CLS = 0`) y un adecuado cumplimiento de las verificaciones técnicas gracias a una portada liviana y limpia con el tema Prespa Wellness.
-- **Mi categoría más débil y por qué:** **Accesibilidad (87/100)**, convirtiéndose en el principal ámbito de mejora identificado. En diseños minimalistas de tonos suaves es habitual encontrar elementos con contraste insuficiente, atributos `alt` faltantes o saltos en la jerarquía de encabezados que conviene corregir para lograr una navegación más inclusiva.
-- **Problemas que encontré en el informe:** aunque el desempeño técnico general es muy sólido, la herramienta muestra oportunidades de mejora en **Accesibilidad (87)**, detalles menores en **SEO (91)** y un **Speed Index de 3,8 s** en versión móvil (influenciado por los límites de tiempo de respuesta del hosting gratuito InfinityFree).
-
-### Conclusión del análisis Lighthouse
-
-De acuerdo con la evaluación realizada mediante Google PageSpeed Insights (Lighthouse) tanto en **móvil** como en **escritorio**, el sitio web obtuvo resultados muy favorables en la mayoría de las categorías analizadas. Destaca especialmente el **rendimiento** (**98 puntos en móvil** y **99 en escritorio**) y las **prácticas recomendadas (100 puntos)**, lo que refleja una experiencia de navegación rápida, sin bloqueos (`TBT = 0 ms`) ni saltos visuales (`CLS = 0`) y con un adecuado cumplimiento de las verificaciones técnicas.
-
-Por otra parte, la categoría **SEO** alcanzó **91 puntos**, evidenciando un buen nivel de optimización técnica para facilitar la comprensión del sitio por parte de los motores de búsqueda. Sin embargo, la **accesibilidad** obtuvo **87 puntos**, convirtiéndose en el principal ámbito de mejora identificado junto con el **Speed Index de 3,8 s** en móvil (asociado a los límites del servidor gratuito InfinityFree), por lo que se recomienda revisar los elementos específicos señalados por Lighthouse para facilitar una navegación más inclusiva.
-
-En conclusión, el sitio presenta un desempeño técnico sólido. Se recomienda mantener las condiciones de rendimiento y buenas prácticas alcanzadas, junto con implementar mejoras progresivas en accesibilidad, SEO y velocidad de respuesta del servidor en la Etapa 2, con el propósito de fortalecer la experiencia del usuario y la calidad general del sitio web.
-
-## 3. Mejoras (1 pt)
-
-| Mejora | Qué problema resuelve | ¿Aplicada o propuesta? | Resultado (si la aplicaste) |
-|---|---|---|---|
-| **Revisar contraste de colores, textos alternativos (`alt`) y jerarquía de encabezados** | Atiende los puntos pendientes de **Accesibilidad (87/100)** para mejorar la legibilidad de textos suaves sobre fondos claros y facilitar la navegación mediante lectores de pantalla. | Propuesta | Pendiente de aplicar en los bloques de WordPress y CSS adicional del tema Prespa Wellness. |
-| **Completar y ajustar meta descripciones, títulos y atributos SEO en Yoast SEO** | Permite llevar la categoría **SEO (91/100)** hacia un puntaje cercano a 100, optimizando cómo se indexa y muestra Elysa en buscadores. | Propuesta | Revisión pendiente página por página en el panel de Yoast SEO. |
-| **Optimizar imágenes a WebP y migrar a hosting pago con caché en Etapa 2** | Reduce el **Speed Index en móvil (3,8 s)** y mejora el tiempo de respuesta inicial del servidor más allá de los límites de InfinityFree. | Propuesta | Planificada como Prioridad 1 en [`plan-de-continuidad.md`](plan-de-continuidad.md). |
-
-> No se evalúa que saques un puntaje alto, sino que entiendas qué mide Lighthouse y qué harías para mejorar. Reconoce los límites del hosting gratuito si influyen en tu resultado.
->
-> 
-## Nueva medición después de optimizar imágenes
-
-**Fecha:** 8 de diciembre de 2026  
-**Sitio evaluado:** https://elysa.free.nf/  
-**Herramienta:** Google PageSpeed Insights / Lighthouse
-
-### Resultados en móvil
-
-| Categoría | Puntuación |
+| Categoría | Puntaje |
 |---|---:|
 | Rendimiento | 99 |
 | Accesibilidad | 92 |
-| Buenas prácticas | 77 |
+| Buenas prácticas | 100 |
 | SEO | 92 |
 
-### Resultados en ordenador
+### Versión ordenador
 
-| Categoría | Puntuación |
+| Categoría | Puntaje |
 |---|---:|
 | Rendimiento | 99 |
 | Accesibilidad | 93 |
-| Buenas prácticas | 77 |
+| Buenas prácticas | 100 |
 | SEO | 92 |
 
-### Cambios realizados
+## 3. Análisis de resultados
 
-Se optimizaron las cuatro imágenes principales del sitio y se convirtieron al formato WebP. Posteriormente, se subieron a la Biblioteca de medios de WordPress y se reemplazaron las direcciones externas por las nuevas direcciones alojadas en el propio sitio.
+Los resultados muestran un buen nivel de optimización general del sitio web.
 
-Se verificó que las imágenes cargaran correctamente y que el diseño de la página se mantuviera después de actualizar.
+- **Rendimiento:** el puntaje de 99 en ambas versiones refleja una carga rápida y una buena optimización de los recursos.
+- **Accesibilidad:** los resultados de 92 en móvil y 93 en ordenador muestran que el sitio es bastante accesible, aunque todavía existen oportunidades de mejora.
+- **Buenas prácticas:** se obtuvo un puntaje de 100 en ambas versiones, lo que indica un cumplimiento positivo de las recomendaciones técnicas evaluadas.
+- **SEO:** el puntaje de 92 en ambas versiones refleja una estructura adecuada para el posicionamiento en buscadores.
 
-### Análisis
+## 4. Mejoras implementadas
 
-Los resultados muestran un rendimiento de 99 puntos tanto en móvil como en ordenador. La accesibilidad alcanzó 92 puntos en móvil y 93 en ordenador. El SEO obtuvo 92 puntos en ambos dispositivos.
+Durante el proceso de optimización se realizaron las siguientes acciones:
 
-La categoría de buenas prácticas obtuvo 77 puntos, por lo que requiere una revisión de los diagnósticos de Lighthouse para identificar los problemas concretos y determinar las correcciones necesarias.
+1. **Optimización de imágenes:** se convirtieron las cuatro imágenes principales del sitio al formato WebP para reducir su peso y mejorar los tiempos de carga.
+2. **Corrección de enlaces HTTPS:** se reemplazaron las direcciones HTTP de las imágenes por enlaces HTTPS para evitar contenido mixto y mejorar la seguridad.
 
+Estas modificaciones permitieron alcanzar un rendimiento de 99 y un puntaje de buenas prácticas de 100 tanto en móvil como en ordenador.
 
-### Correcciones realizadas
+## 5. Oportunidades de mejora
 
-Se verificó el funcionamiento del sitio mediante HTTPS y se actualizaron las cuatro imágenes principales para utilizar direcciones seguras.
+Aunque los resultados son positivos, se identifican oportunidades para continuar mejorando:
 
-Después de estos cambios se realizó una nueva evaluación con Google PageSpeed Insights. La categoría Buenas prácticas alcanzó 100 puntos tanto en móvil como en ordenador.
+- Revisar los elementos de accesibilidad, especialmente los textos alternativos de las imágenes, los contrastes y las etiquetas de los formularios.
+- Revisar las recomendaciones SEO para mejorar títulos, descripciones y estructura de encabezados.
 
-Aunque algunos diagnósticos de seguridad todavía muestran advertencias, estos ya no afectan la puntuación de esta categoría. Se deja constancia de los resultados obtenidos y de las mejoras realizadas.
+## 6. Conclusión
 
-### Evidencias
+La evaluación de Lighthouse permitió comprobar que el sitio web Elysa presenta un buen rendimiento tanto en dispositivos móviles como en ordenadores.
+
+Las optimizaciones realizadas, especialmente la conversión de imágenes a WebP y la corrección de enlaces HTTPS, contribuyeron a mejorar la calidad técnica del sitio.
+
+Se recomienda continuar realizando evaluaciones periódicas para mantener el rendimiento, la accesibilidad, las buenas prácticas y el posicionamiento SEO.
+
+## 7. Evidencias
 
 - Captura de Lighthouse en móvil con 100 puntos en Buenas prácticas.
 - <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2cf0b207-2b24-4e0d-9e23-11eaa2efce09" />
