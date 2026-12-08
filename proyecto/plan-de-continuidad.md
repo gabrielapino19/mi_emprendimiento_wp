@@ -68,3 +68,13 @@ gantt
 | **Errores o pérdida de información durante la migración desde InfinityFree al nuevo hosting** | Generar previamente un respaldo completo con BackWPup (base de datos + `wp-content`) y validar primero la restauración en Local WP antes de modificar los DNS hacia el nuevo servidor. | Antes de iniciar la migración en la Semana 1 o si la importación en el nuevo servidor arroja errores. |
 | **Los correos de confirmación de reservas o compras no llegan al cliente o caen en spam** | Configurar WP Mail SMTP con el correo corporativo del nuevo hosting (registros SPF/DKIM) y probar el flujo completo; mantener un botón directo a WhatsApp en la página de Contacto y confirmación. | Si durante las pruebas de reservas o WooCommerce el correo de notificación no llega en menos de 5 minutos. |
 | **Incompatibilidad visual o caída de rendimiento al sumar WooCommerce y reservas sobre Prespa Wellness** | Probar cada plugin nuevo en entorno de pruebas (*staging* o Local WP) uno a la vez, activar caché de página, comprimir imágenes a WebP y evaluar un tema compatible con WooCommerce si hubiera conflictos graves. | Si tras activar un plugin nuevo se rompe el diseño móvil, aparece un error fatal o el rendimiento en Lighthouse cae drásticamente. |
+
+## Respaldo manual de Elysa – 8 de diciembre de 2026
+
+Debido a que BackWPup no pudo iniciar el proceso de respaldo y se detectaron problemas con WP-Cron, se realizó un respaldo manual del sitio.
+
+Se exportó la base de datos desde phpMyAdmin en formato SQL y se descargaron los archivos del sitio desde el servidor mediante FTP utilizando FileZilla.
+
+Ambas copias se almacenaron en una carpeta privada del computador, fuera del repositorio público de GitHub.
+
+**Resultado:** respaldo manual de la base de datos y los archivos de WordPress completado.
