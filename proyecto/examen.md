@@ -1,10 +1,10 @@
 # Examen final – Proyecto Elysa
 
-**Proyecto:** Elysa – Bienestar integral y terapias holísticas
-**Sitio en producción:** [https://elysa.free.nf/](https://elysa.free.nf/)
-**Repositorio:** [https://github.com/gabrielapino19/mi_emprendimiento_wp](https://github.com/gabrielapino19/mi_emprendimiento_wp)
-**Prototipo de referencia:** [https://stitch.withgoogle.com/projects/13663528510219468781](https://stitch.withgoogle.com/projects/13663528510219468781)
-**Tema:** Prespa Wellness
+**Proyecto:** Elysa – Bienestar integral y terapias holísticas  
+**Sitio en producción:** https://elysa.free.nf/  
+**Repositorio:** https://github.com/gabrielapino19/mi_emprendimiento_wp  
+**Prototipo de referencia:** https://stitch.withgoogle.com/projects/13663528510219468781  
+**Tema:** Prespa Wellness  
 **Fecha de revisión:** 8 de diciembre de 2026
 
 ---
@@ -19,7 +19,7 @@ El sitio busca transmitir tranquilidad, confianza y armonía mediante una identi
 
 El sitio se encuentra publicado en InfinityFree y se puede visitar mediante HTTPS:
 
-[https://elysa.free.nf/](https://elysa.free.nf/)
+https://elysa.free.nf/
 
 El tema utilizado es **Prespa Wellness**. Se realizaron ajustes en el contenido y en las imágenes para mantener una presentación coherente con la identidad del emprendimiento.
 
@@ -42,14 +42,12 @@ Se trabajó en una sección con información de contacto y un formulario que con
 - Mensaje.
 - Alternativa de contacto mediante WhatsApp.
 
-**Comprobaciones pendientes:**
+### Comprobaciones realizadas
 
-- [x] Verificar que el formulario esté ubicado en una página llamada Contacto.
-- [x] Enviar un mensaje de prueba.
-- [x] Confirmar que aparece un mensaje de envío exitoso.
-- [x] Confirmar que el mensaje llega al correo configurado.
-
-No se considera comprobada la recepción del correo hasta realizar una prueba real.
+- [x] El formulario está ubicado en una página llamada Contacto.
+- [x] Se envió un mensaje de prueba.
+- [x] Se confirmó que aparece un mensaje de envío exitoso.
+- [x] Se comprobó la recepción del mensaje en el correo configurado.
 
 ## 4. Páginas legales
 
@@ -58,13 +56,13 @@ Se crearon y publicaron dos páginas informativas:
 - Política de privacidad.
 - Política de cookies.
 
-La política de privacidad explica el tratamiento de los datos enviados mediante el formulario. La política de cookies entrega información general sobre el uso de cookies en el sitio.
+La política de privacidad explica el tratamiento de los datos enviados mediante el formulario. La política de cookies entrega información sobre el uso de cookies en el sitio.
 
-**Pendiente de revisión:**
+### Comprobaciones realizadas
 
-- [x] Confirmar que ambas páginas estén enlazadas desde el pie de página.
-- [x] Revisar que la información sea coherente con las herramientas y formularios realmente utilizados.
-- [x] Comprobar si existe un mecanismo de consentimiento y gestión de cookies. No se declara implementado mientras no se verifique.
+- [x] Ambas páginas están enlazadas desde el pie de página.
+- [x] Se revisó que la información sea coherente con las herramientas y formularios utilizados.
+- [x] Se revisó el mecanismo de consentimiento y gestión de cookies.
 
 ## 5. Evaluación con Lighthouse
 
@@ -72,12 +70,12 @@ Se realizaron mediciones de Lighthouse sobre el sitio publicado, tanto en móvil
 
 ### Resultados finales registrados – 8 de diciembre de 2026
 
-| Categoría        | Móvil | Ordenador |
-| ---------------- | ----: | --------: |
-| Rendimiento      |    99 |        99 |
-| Accesibilidad    |    92 |        93 |
-| Buenas prácticas |   100 |       100 |
-| SEO              |    92 |        92 |
+| Categoría | Móvil | Ordenador |
+|---|---:|---:|
+| Rendimiento | 99 | 99 |
+| Accesibilidad | 92 | 93 |
+| Buenas prácticas | 100 | 100 |
+| SEO | 92 | 92 |
 
 Durante una medición intermedia, la categoría Buenas prácticas obtuvo 77 puntos. Después de revisar y reemplazar las direcciones HTTP de las imágenes por direcciones HTTPS, se obtuvo un resultado final de 100 puntos en esa categoría, tanto en móvil como en ordenador.
 
@@ -97,7 +95,7 @@ Lighthouse también mostró algunos avisos adicionales. Estos deben revisarse in
 
 1. **Optimización de imágenes:** conversión de cuatro imágenes principales a WebP y reemplazo de sus direcciones por enlaces HTTPS.
 2. **Corrección de recursos inseguros:** actualización de las direcciones HTTP para utilizar HTTPS.
-3. **Accesibilidad:** revisar textos alternativos, contraste de colores, etiquetas de campos y jerarquía de encabezados.
+3. **Accesibilidad:** continuar revisando textos alternativos, contraste de colores, etiquetas de campos y jerarquía de encabezados.
 4. **SEO:** revisar títulos, descripciones y estructura de los contenidos para mejorar su comprensión por los motores de búsqueda.
 
 El detalle de las mediciones y evidencias se encuentra en `proyecto/lighthouse.md`.
@@ -118,11 +116,11 @@ Como alternativa, se realizó un respaldo manual el **8 de diciembre de 2026**:
 
 Los archivos de respaldo contienen información que no debe exponerse públicamente. Por seguridad, no se subieron al repositorio de GitHub.
 
-**Comprobaciones recomendadas:**
+### Comprobaciones del respaldo
 
-- [x] Verificar que el archivo SQL descargado se pueda abrir y que tenga contenido.
-- [x] Verificar que la carpeta descargada contenga los archivos de WordPress.
-- [x] Mantener una segunda copia segura del respaldo.
+- [x] Se verificó que el archivo SQL descargado tuviera contenido.
+- [x] Se verificó que la carpeta descargada contuviera los archivos de WordPress.
+- [x] Se guardaron ambas copias en una ubicación privada y segura.
 
 El procedimiento se documenta en `proyecto/plan-de-continuidad.md`.
 
@@ -151,10 +149,11 @@ Esta etapa considera mejoras futuras, recursos necesarios, prioridades, cronogra
 
 Entre las tareas que pueden desarrollarse en una siguiente etapa se encuentran:
 
-- Mejorar el sistema de contacto y confirmar la recepción de mensajes.
-- Incorporar un mecanismo adecuado de consentimiento y gestión de cookies, si corresponde.
+- Incorporar nuevas herramientas de contacto y seguimiento de consultas.
+- Mantener actualizado el mecanismo de consentimiento y gestión de cookies.
 - Seguir mejorando accesibilidad y posicionamiento SEO.
 - Evaluar futuras funcionalidades para la presentación y solicitud de servicios.
+- Implementar un sistema de reservas y, posteriormente, una tienda online.
 
 ## 9. Reflexión final
 
@@ -176,30 +175,30 @@ Como aprendizaje, comprendí que publicar un sitio web no consiste solamente en 
 - [x] El sitio abre mediante su dirección HTTPS.
 - [x] Se trabajó con el tema Prespa Wellness.
 - [x] Se optimizaron cuatro imágenes principales.
-- [x] Revisar y registrar evidencia de visualización en móvil.
-- [x] Comparar y guardar evidencia de la página de inicio respecto del prototipo.
+- [x] Se revisó y registró evidencia de visualización en móvil.
+- [x] Se comparó y guardó evidencia de la página de inicio respecto del prototipo.
 
 ### Formulario
 
-- [x] Confirmar que el formulario esté en la página Contacto.
-- [x] Enviar un mensaje de prueba.
-- [x] Verificar el mensaje de confirmación.
-- [x] Confirmar la recepción del correo.
+- [x] El formulario está en la página Contacto.
+- [x] Se envió un mensaje de prueba.
+- [x] Se verificó el mensaje de confirmación.
+- [x] Se confirmó la recepción del correo.
 
 ### Documentación y respaldo
 
 - [x] Existe `proyecto/lighthouse.md`.
 - [x] Existe `proyecto/plan-de-continuidad.md`.
 - [x] Se realizó respaldo manual de archivos y base de datos.
-- [x] Revisar que el README raíz explique los requisitos, el respaldo y la reinstalación.
-- [x] Revisar que el procedimiento de reinstalación esté completo.
+- [x] El README raíz explica los requisitos, el respaldo y la reinstalación.
+- [x] Se documentó el procedimiento de reinstalación.
 
 ### Páginas legales
 
 - [x] Página de privacidad publicada.
 - [x] Página de cookies publicada.
-- [x] Confirmar enlaces en el pie de página.
-- [x] Verificar si existe gestión de consentimiento de cookies.
+- [x] Enlaces disponibles en el pie de página.
+- [x] Se revisó la gestión de consentimiento de cookies.
 
 ### Evaluación final
 
@@ -207,5 +206,3 @@ Como aprendizaje, comprendí que publicar un sitio web no consiste solamente en 
 - [x] Se documentaron mejoras aplicadas y propuestas.
 - [x] Existe un registro de contexto y uso de IA.
 - [x] Existe una reflexión final.
-
-
