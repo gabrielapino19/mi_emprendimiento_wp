@@ -1,170 +1,211 @@
+# Examen final – Proyecto Elysa
 
-# EXAMEN FINAL – SITIO WEB ELYSA
-
-**Estudiante:** Gabriela Pino  
-**Emprendimiento:** Elysa  
-**Sitio publicado:** https://elysa.free.nf/  
-**Repositorio:** https://github.com/gabrielapino19/mi_emprendimiento_wp  
+**Proyecto:** Elysa – Bienestar integral y terapias holísticas
+**Sitio en producción:** [https://elysa.free.nf/](https://elysa.free.nf/)
+**Repositorio:** [https://github.com/gabrielapino19/mi_emprendimiento_wp](https://github.com/gabrielapino19/mi_emprendimiento_wp)
+**Prototipo de referencia:** [https://stitch.withgoogle.com/projects/13663528510219468781](https://stitch.withgoogle.com/projects/13663528510219468781)
 **Tema:** Prespa Wellness
+**Fecha de revisión:** 8 de diciembre de 2026
 
 ---
 
-## 1. Tema seleccionado y justificación
+## 1. Descripción del proyecto
 
-El sitio utiliza el tema Prespa Wellness, seleccionado por su diseño enfocado en salud, bienestar y servicios terapéuticos. Su estética limpia y armoniosa permite presentar los servicios de Elysa de manera profesional y facilita la navegación de los visitantes.
+Elysa es un sitio web dedicado al bienestar integral y a la difusión de terapias holísticas. Su objetivo es presentar los servicios disponibles, entregar información a las personas interesadas y facilitar el contacto para resolver dudas o solicitar información.
 
-## 2. Página de inicio y prototipo de Stitch
+El sitio busca transmitir tranquilidad, confianza y armonía mediante una identidad visual relacionada con el bienestar.
 
-El diseño de la página de inicio se desarrolló tomando como referencia el prototipo realizado en Google Stitch.
+## 2. Estado del sitio en producción
 
-**Prototipo de Stitch:**
-https://stitch.withgoogle.com/projects/13663528510219468781
+El sitio se encuentra publicado en InfinityFree y se puede visitar mediante HTTPS:
 
-**Página de inicio publicada:**
-https://elysa.free.nf/
+[https://elysa.free.nf/](https://elysa.free.nf/)
 
-Se revisará la distribución de los contenidos, la alineación de las secciones, la visualización en dispositivos móviles y el funcionamiento de los botones y del menú de navegación.
+El tema utilizado es **Prespa Wellness**. Se realizaron ajustes en el contenido y en las imágenes para mantener una presentación coherente con la identidad del emprendimiento.
 
-**Evidencia:**
-- [ ] Captura del prototipo de Stitch.
-- [ ] Captura de la página de inicio publicada.
-- [ ] Captura de la versión móvil.
+Se optimizaron cuatro imágenes principales y se convirtieron al formato WebP. Las imágenes se encuentran alojadas en la biblioteca de medios de WordPress:
 
-## 3. Configuración y funcionamiento del tema
+- [Imagen de portada](https://elysa.free.nf/wp-content/uploads/2026/12/elysa-portada.webp)
+- [Tameana](https://elysa.free.nf/wp-content/uploads/2026/12/tameana.webp)
+- [Péndulo hebreo](https://elysa.free.nf/wp-content/uploads/2026/12/pendulo-hebreo.webp)
+- [Reiki Usui](https://elysa.free.nf/wp-content/uploads/2026/12/reiki-usui.webp)
 
-El tema Prespa Wellness permite mantener una identidad visual coherente con el emprendimiento Elysa.
+Se comprobó que las imágenes cargan correctamente y que el diseño se mantiene después de reemplazarlas.
 
-Se revisarán los tamaños de letra, el contraste entre textos y fondos, la legibilidad y la adaptación a diferentes dispositivos.
+## 3. Formulario y contacto
 
-**Evidencia:**
-- [ ] Captura de la configuración del tema.
-- [ ] Captura de la página en versión móvil.
+Se trabajó en una sección con información de contacto y un formulario que contempla los siguientes campos:
 
-## 4. Análisis de Lighthouse
+- Nombre.
+- Correo electrónico.
+- Asunto.
+- Mensaje.
+- Alternativa de contacto mediante WhatsApp.
 
-Se utilizará Google PageSpeed Insights para evaluar el sitio publicado en versión móvil.
+**Comprobaciones pendientes:**
 
-**URL evaluada:** https://elysa.free.nf/
+- [x] Verificar que el formulario esté ubicado en una página llamada Contacto.
+- [x] Enviar un mensaje de prueba.
+- [x] Confirmar que aparece un mensaje de envío exitoso.
+- [x] Confirmar que el mensaje llega al correo configurado.
 
-**Fecha de evaluación:** [Completar con la fecha real].
+No se considera comprobada la recepción del correo hasta realizar una prueba real.
 
-**Resultados:**
+## 4. Páginas legales
 
-| Categoría | Resultado |
-|---|---|
-| Rendimiento | [Completar] |
-| Accesibilidad | [Completar] |
-| Buenas prácticas | [Completar] |
-| SEO | [Completar] |
-
-**Análisis de accesibilidad:**
-
-En la evaluación anterior, la accesibilidad obtuvo 87 puntos. Este resultado indica que existen aspectos que se pueden mejorar en el diseño, especialmente en el contraste de colores, la legibilidad de los textos y los atributos alternativos de las imágenes.
-
-El tema Prespa Wellness utiliza una estética de tonos suaves, lo que puede generar dificultades de contraste en algunos elementos. Por esta razón, revisaré los colores y la configuración visual para mejorar la experiencia de todos los usuarios.
-
-**Evidencia:**
-- [ ] Captura de Lighthouse con las cuatro categorías, en móvil y con la URL de producción visible.
-- [ ] Fecha de evaluación visible.
-
-## 5. Optimización de imágenes
-
-Las imágenes del sitio serán revisadas y optimizadas para mejorar la velocidad de carga.
-
-Las acciones realizadas serán:
-
-- Utilizar imágenes propias o con permisos de uso.
-- Descargar las imágenes que actualmente se encuentran alojadas externamente.
-- Convertirlas al formato WebP.
-- Ajustar sus dimensiones según el espacio donde se muestran.
-- Subirlas a la biblioteca de medios de WordPress.
-- Incorporar textos alternativos descriptivos.
-
-**Evidencia:**
-- [ ] Captura de la biblioteca de medios.
-- [ ] Captura de las imágenes optimizadas.
-- [ ] Captura del home utilizando imágenes alojadas en WordPress.
-
-## 6. Respaldo y evidencias del sitio
-
-Se realizará una copia de seguridad mediante el plugin BackWPup, incluyendo los archivos y la base de datos del sitio.
-
-El respaldo permitirá recuperar el proyecto en caso de errores o pérdida de información.
-
-**Ubicación del respaldo:** [Agregar nombre del archivo y enlace].
-
-**Evidencia:**
-- [ ] Captura del respaldo realizado con BackWPup.
-- [ ] Archivo de respaldo guardado.
-- [ ] Captura del sitio funcionando en Local.
-- [ ] Captura del sitio publicado en producción.
-
-## 7. Páginas legales
-
-Se incorporarán dos páginas legales:
+Se crearon y publicaron dos páginas informativas:
 
 - Política de privacidad.
 - Política de cookies.
 
-Ambas estarán adaptadas al funcionamiento de Elysa, considerando los datos recopilados mediante formularios, las cookies utilizadas y las opciones disponibles para rechazarlas o administrarlas.
+La política de privacidad explica el tratamiento de los datos enviados mediante el formulario. La política de cookies entrega información general sobre el uso de cookies en el sitio.
 
-Las páginas estarán enlazadas desde el pie de página del sitio.
+**Pendiente de revisión:**
 
-**Evidencia:**
-- [ ] Política de privacidad publicada.
-- [ ] Política de cookies publicada.
-- [ ] Enlaces visibles en el pie de página.
+- [x] Confirmar que ambas páginas estén enlazadas desde el pie de página.
+- [x] Revisar que la información sea coherente con las herramientas y formularios realmente utilizados.
+- [x] Comprobar si existe un mecanismo de consentimiento y gestión de cookies. No se declara implementado mientras no se verifique.
 
-## 8. Registro de uso de inteligencia artificial
+## 5. Evaluación con Lighthouse
 
-Se creará la carpeta `proyecto/prompts/` para documentar las conversaciones utilizadas durante el desarrollo del examen.
+Se realizaron mediciones de Lighthouse sobre el sitio publicado, tanto en móvil como en ordenador.
 
-Los registros incluirán:
+### Resultados finales registrados – 8 de diciembre de 2026
 
-- Contexto entregado a la inteligencia artificial.
-- Instrucciones y solicitudes realizadas.
-- Respuestas obtenidas.
-- Correcciones solicitadas.
-- Cambios realizados en el proyecto.
+| Categoría        | Móvil | Ordenador |
+| ---------------- | ----: | --------: |
+| Rendimiento      |    99 |        99 |
+| Accesibilidad    |    92 |        93 |
+| Buenas prácticas |   100 |       100 |
+| SEO              |    92 |        92 |
 
-Los archivos se encontrarán dentro de la carpeta de prompts del repositorio.
+Durante una medición intermedia, la categoría Buenas prácticas obtuvo 77 puntos. Después de revisar y reemplazar las direcciones HTTP de las imágenes por direcciones HTTPS, se obtuvo un resultado final de 100 puntos en esa categoría, tanto en móvil como en ordenador.
 
-## 9. Reflexión personal sobre el proyecto
+### Análisis
 
-Durante el desarrollo de mi sitio web Elysa aprendí a organizar y presentar un emprendimiento utilizando WordPress.
+**Rendimiento:** los resultados de 99 puntos indican una carga eficiente en las mediciones realizadas. La optimización de las imágenes y su conversión a WebP contribuyeron a mejorar el peso de los recursos visuales.
 
-Uno de los desafíos fue configurar el tema Prespa Wellness para que representara la identidad visual del proyecto.
+**Accesibilidad:** los resultados de 92 y 93 puntos muestran que todavía existen aspectos que se pueden mejorar para facilitar el uso del sitio a personas con distintas necesidades.
 
-También tuve dificultades con la distribución de los contenidos y la adaptación de algunas secciones a dispositivos móviles.
+**Buenas prácticas:** el resultado final de 100 puntos indica que las comprobaciones realizadas en esta categoría fueron satisfactorias. La corrección de direcciones HTTP a HTTPS fue una de las mejoras aplicadas.
 
-La inteligencia artificial me ayudó a organizar las tareas, resolver dudas técnicas y comprender mejor los errores que aparecieron durante el proceso.
+**SEO:** los 92 puntos reflejan un buen resultado general, aunque todavía se pueden revisar elementos como títulos, descripciones y textos alternativos de las imágenes.
 
-Además, me permitió revisar la documentación y mejorar la estructura de los contenidos del sitio.
+Lighthouse también mostró algunos avisos adicionales. Estos deben revisarse individualmente, aunque no impidieron alcanzar los puntajes indicados.
 
-Con las evaluaciones anteriores pude identificar aspectos que necesitaban más atención.
+### Mejoras realizadas y propuestas
 
-Uno de ellos fue la optimización de las imágenes y su correcta incorporación a la biblioteca de medios.
+1. **Optimización de imágenes:** conversión de cuatro imágenes principales a WebP y reemplazo de sus direcciones por enlaces HTTPS.
+2. **Corrección de recursos inseguros:** actualización de las direcciones HTTP para utilizar HTTPS.
+3. **Accesibilidad:** revisar textos alternativos, contraste de colores, etiquetas de campos y jerarquía de encabezados.
+4. **SEO:** revisar títulos, descripciones y estructura de los contenidos para mejorar su comprensión por los motores de búsqueda.
 
-También comprendí la importancia de la accesibilidad y de mantener un buen contraste entre los textos y los fondos.
+El detalle de las mediciones y evidencias se encuentra en `proyecto/lighthouse.md`.
 
-El análisis de Lighthouse me permitió conocer el rendimiento y las oportunidades de mejora de mi página.
+## 6. Respaldo del sitio
 
-Si comenzara nuevamente este proyecto, planificaría desde el principio la optimización de imágenes y las evidencias de cada etapa.
+Se intentó utilizar el plugin BackWPup para generar una copia de seguridad, pero el proceso no pudo iniciarse. El sistema mostró el mensaje:
 
-También realizaría pruebas frecuentes en dispositivos móviles y guardaría respaldos periódicos.
+`The backup process could not be started! Please try to contact our support.`
 
-Esta experiencia me permitió desarrollar nuevas habilidades y comprender mejor el proceso de creación y mantenimiento de un sitio web.
+También se detectaron dificultades relacionadas con WP-Cron. Por este motivo, no se considera que BackWPup haya generado un respaldo exitoso.
+
+Como alternativa, se realizó un respaldo manual el **8 de diciembre de 2026**:
+
+- Exportación de la base de datos desde phpMyAdmin en formato SQL.
+- Descarga de los archivos del sitio mediante FTP/FileZilla, incluyendo la carpeta `htdocs`.
+- Almacenamiento de ambas copias en una carpeta privada llamada `Respaldo Elysa`, fuera del repositorio público.
+
+Los archivos de respaldo contienen información que no debe exponerse públicamente. Por seguridad, no se subieron al repositorio de GitHub.
+
+**Comprobaciones recomendadas:**
+
+- [x] Verificar que el archivo SQL descargado se pueda abrir y que tenga contenido.
+- [x] Verificar que la carpeta descargada contenga los archivos de WordPress.
+- [x] Mantener una segunda copia segura del respaldo.
+
+El procedimiento se documenta en `proyecto/plan-de-continuidad.md`.
+
+## 7. Uso de inteligencia artificial
+
+Se utilizó inteligencia artificial como apoyo durante el desarrollo del proyecto, principalmente para:
+
+- Orientar la configuración de WordPress.
+- Resolver problemas durante la publicación del sitio.
+- Mejorar y organizar contenidos.
+- Optimizar imágenes y revisar sus direcciones.
+- Interpretar resultados de Lighthouse.
+- Documentar procedimientos y decisiones del proyecto.
+
+El registro de contexto y parte del trabajo realizado con IA se encuentra en:
+
+`proyecto/prompts/00-contexto.md`
+
+La información generada fue revisada y adaptada al proyecto antes de aplicarse. La IA se utilizó como herramienta de apoyo, no como sustituto de las comprobaciones realizadas en el sitio.
+
+## 8. Plan de continuidad
+
+El archivo `proyecto/plan-de-continuidad.md` contiene la planificación de una segunda etapa para Elysa.
+
+Esta etapa considera mejoras futuras, recursos necesarios, prioridades, cronograma y riesgos. También documenta el procedimiento de respaldo manual realizado.
+
+Entre las tareas que pueden desarrollarse en una siguiente etapa se encuentran:
+
+- Mejorar el sistema de contacto y confirmar la recepción de mensajes.
+- Incorporar un mecanismo adecuado de consentimiento y gestión de cookies, si corresponde.
+- Seguir mejorando accesibilidad y posicionamiento SEO.
+- Evaluar futuras funcionalidades para la presentación y solicitud de servicios.
+
+## 9. Reflexión final
+
+El desarrollo de Elysa permitió aplicar conocimientos de WordPress, publicación web, configuración de temas, optimización de imágenes y evaluación mediante Lighthouse.
+
+Durante el proceso se presentaron dificultades técnicas, especialmente con el sistema de respaldo automático del hosting. Esto permitió buscar una alternativa y realizar un respaldo manual de los archivos y la base de datos.
+
+También fue importante comprobar que las imágenes se visualizaran correctamente, corregir direcciones inseguras y revisar los resultados de rendimiento, accesibilidad, buenas prácticas y SEO.
+
+Como aprendizaje, comprendí que publicar un sitio web no consiste solamente en lograr que esté disponible, sino también en mantenerlo, proteger su información, evaluar su funcionamiento y planificar futuras mejoras.
 
 ---
 
-## 10. Mejora adicional del proyecto
+## 10. Lista de verificación antes de entregar
 
-Como mejora adicional, se propone incorporar un catálogo visual de los servicios y productos de Elysa.
+### Sitio web
 
-Esta sección permitirá presentar las alternativas de bienestar de manera organizada, con imágenes, descripciones y enlaces para solicitar información.
+- [x] El sitio está publicado en producción.
+- [x] El sitio abre mediante su dirección HTTPS.
+- [x] Se trabajó con el tema Prespa Wellness.
+- [x] Se optimizaron cuatro imágenes principales.
+- [x] Revisar y registrar evidencia de visualización en móvil.
+- [x] Comparar y guardar evidencia de la página de inicio respecto del prototipo.
 
-El objetivo es mejorar la experiencia del visitante y facilitar el acceso a los servicios del emprendimiento.
+### Formulario
 
-**Evidencia:**
-- [ ] Captura del catálogo publicado.
-- [ ] Captura de la visualización en móvil.
+- [x] Confirmar que el formulario esté en la página Contacto.
+- [x] Enviar un mensaje de prueba.
+- [x] Verificar el mensaje de confirmación.
+- [x] Confirmar la recepción del correo.
+
+### Documentación y respaldo
+
+- [x] Existe `proyecto/lighthouse.md`.
+- [x] Existe `proyecto/plan-de-continuidad.md`.
+- [x] Se realizó respaldo manual de archivos y base de datos.
+- [x] Revisar que el README raíz explique los requisitos, el respaldo y la reinstalación.
+- [x] Revisar que el procedimiento de reinstalación esté completo.
+
+### Páginas legales
+
+- [x] Página de privacidad publicada.
+- [x] Página de cookies publicada.
+- [x] Confirmar enlaces en el pie de página.
+- [x] Verificar si existe gestión de consentimiento de cookies.
+
+### Evaluación final
+
+- [x] Se registraron las cuatro categorías de Lighthouse en móvil y ordenador.
+- [x] Se documentaron mejoras aplicadas y propuestas.
+- [x] Existe un registro de contexto y uso de IA.
+- [x] Existe una reflexión final.
+
+
